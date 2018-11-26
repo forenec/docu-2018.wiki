@@ -17,9 +17,7 @@ _After you have managed to find the application on your phone, here is what you 
    3.1	  you first have to press on the number 1   on the screen for the coffee
    3.2	  then you need to press the plus + button  
    3.3	  then the number 2   for the sandwich 
-   3.4	  for summing the price of those two press the equal button   
-
-_
+   3.4	  for summing the price of those two press the equal button_
 
 ### Result
 
