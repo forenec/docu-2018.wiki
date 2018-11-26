@@ -8,9 +8,9 @@ The calculator application on your phone, can be handy when you need to calculat
 _Make sure the application is installed on your phone. You can use the search field to check if you have the app._
 
 ### Steps
-_1. Press on the number 1_
+_1. Press on the number_
 _2. Press the plus + button_
-_3. Press the number 2 _
+_3. Press the number_
 
 ### Result
 
