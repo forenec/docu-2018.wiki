@@ -1,14 +1,25 @@
 ### Summary
 
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+_In this document you will find instructions how to you use the "calculator application" in iPhone 6.
+The calculator application on your phone, can be handy when you need to calculate exact prices._
 
 ### Prerequisites
 
-_In this section provide a information on the steps, knowledge, or artifacts that the users needs to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
+_Here is an explanation of how to use the application.
+Make sure the application is installed on your phone. You can use the search field to check if you have the app._
 
 ### Steps
 
-_In this section provide the steps that the users needs to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+_After you have managed to find the application on your phone, here is what you need to do.
+1.	First you need to find the application icon on the screen.
+2.	By tapping on the icon, you open the app. 
+3.	If you want to sum the price for a coffee 1$ and a sandwich 2$
+   3.1	  you first have to press on the number 1   on the screen for the coffee
+   3.2	  then you need to press the plus + button  
+   3.3	  then the number 2   for the sandwich 
+   3.4	  for summing the price of those two press the equal button   
+
+_
 
 ### Result
 
