@@ -2,12 +2,14 @@
 
 ## Summary
 
-In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page.
+In this document, you will learn, why knowing how to you Google Chrome is important for a student. 
 
 ## Detailed Overview
 
-In this section provide the details related to your conceptual conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or a video files to explain the details.
+As a student, you need the speed and efficiency of the modern browsers, to be able to learn fast.
+The browser Google Chrome has everything you need to make the most of the web, like quick answers in your address bar, one-click translation, and personalized articles for you on your phone.
+
 
 ## Example
 
-In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
+Next time you use the Google Chrome browser, you may try to use the feature “quick answers in your address bar”, to find what’s the weather in your town. 
