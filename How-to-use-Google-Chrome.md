@@ -2,7 +2,7 @@
 
 ## Summary
 
-In this document, you will learn, why knowing how to you Google Chrome is important for a student. 
+In this document, you will learn, why knowing how to you Google Chrome is important for students. 
 
 ## Detailed Overview
 
