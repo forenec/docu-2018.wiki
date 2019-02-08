@@ -2,12 +2,12 @@
 
 ## Summary
 
-In this document, you will learn, why knowing how to you Google Chrome is important for students. 
+In this document, you will learn, why knowing how to you **Google Chrome** is important for **students**. 
 
 ## Detailed Overview
 
 As a student, you need the speed and efficiency of the modern browsers, to be able to learn fast.
-The browser Google Chrome has everything you need to make the most of the web, like quick answers in your address bar, one-click translation, and personalized articles for you on your phone.
+The browser Google Chrome has everything you need to make the most of the web, like **quick answers** in your address bar, **one-click translation**, and **personalized articles** for you on your phone.
 
 
 ## Example
