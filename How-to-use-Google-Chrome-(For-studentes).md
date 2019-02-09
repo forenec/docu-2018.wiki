@@ -17,6 +17,8 @@ Next time you use the Google Chrome browser, you may try to use the feature “q
 # Task - How to use Chrome's Incognito mode
 
 ## Summary
+You will learn how to open **Incognito mode** window, in order to browse more **secure**. 
+
 Using **Incognito mode** prevents, browser activity tracking.
 
 ## Prerequisites
@@ -33,5 +35,5 @@ A new window appears. In the top corner, with the Incognito icon![inkognito](htt
 ![inkognito_window](https://github.com/forenec/docu-2018/blob/master/images/inkognito_window.png)
 
 ## Example
- 
+If you don’t want Google Chrome to save a record of what you visit and download, you can browse the web privately in Incognito mode.
 
