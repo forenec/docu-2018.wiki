@@ -12,6 +12,7 @@ You will learn how use the **translate option** in Google Chrome, so you can tra
 3. At the top, click on the **Translate icon** ![translate icon](https://github.com/forenec/docu-2018/blob/master/images/translate_icon.png)
 4. Click on **Translate button**.
 5. (Optional) Select the **option button** from the translation window to choose the preferred option.
+
 ![translate window](https://github.com/forenec/docu-2018/blob/master/images/translate_window.png)
 
 **Not working?** Try refreshing the webpage. If it’s still not working, right-click anywhere on the page. Then, click Translate to [Language]. 
@@ -20,4 +21,4 @@ You will learn how use the **translate option** in Google Chrome, so you can tra
 Chrome will translate the webpage this one time.
 
 ## Example
-This feature can be very handy, when searching for information on foreign language webpage.
+This feature can be very handy, when searching for information on a foreign language webpage.
