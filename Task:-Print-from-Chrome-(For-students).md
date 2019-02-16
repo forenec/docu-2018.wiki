@@ -16,9 +16,9 @@ You will learn how use the printing option in Chrome.
 2. Open the page, image or file that you want to print.
 3. Click **File** <span style='font-size:20px;'>&#10095;</span> **Print**. Or, use a keyboard shortcut:
 
-       • Windows & Linux: **Ctrl + p**
+       • Windows & Linux: Ctrl + p
        
-       • Mac: ⌘ **+ p**
+       • Mac: ⌘ + p
 
 4. (Optional) In the window that appears, select the destination and change any print settings that you want.
 5. When ready, click **Print**.
