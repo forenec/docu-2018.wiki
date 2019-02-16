@@ -25,7 +25,7 @@ You will learn how use the printing option in Chrome.
 
 ## Result
 
-Find the paper print on the top of printer device.
+Find the paper print on the top of the printer device.
 
 ## Example
 
